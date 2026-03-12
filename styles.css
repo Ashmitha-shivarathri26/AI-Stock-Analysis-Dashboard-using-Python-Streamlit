@@ -1,0 +1,61 @@
+/* Background */
+
+.main {
+    background-color: #0E1117;
+}
+.metric-card {
+    padding: 20px;
+    border-radius: 12px;
+    color: white;
+    text-align: center;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+/* different colors */
+
+.price-card {
+    background: linear-gradient(135deg, #00c6ff, #0072ff);
+}
+
+.ma-card {
+    background: linear-gradient(135deg, #ff7e5f, #feb47b);
+}
+
+.rsi-card {
+    background: linear-gradient(135deg, #00b09b, #96c93d);
+}
+
+.trend-card {
+    background: linear-gradient(135deg, #ff512f, #dd2476);
+}
+/* Titles */
+
+h1 {
+    color: #00FFA3;
+}
+
+h2, h3 {
+    color: #00C8FF;
+}
+
+/* Sidebar */
+
+section[data-testid="stSidebar"] {
+    background-color: #111827;
+}
+
+/* Metric Cards */
+
+[data-testid="metric-container"] {
+    background-color: #1E222D;
+    border-radius: 10px;
+    padding: 15px;
+    border: 1px solid #2E3440;
+}
+
+/* Chart spacing */
+
+.block-container {
+    padding-top: 2rem;
+}
